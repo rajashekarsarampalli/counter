@@ -1,0 +1,54 @@
+.contain.light {
+  background-color: white;
+  color: black;
+}
+.contain.dark{
+  background-color: black;
+  color: white;
+}
+.counter{
+  border: 2px solid black;
+  width: 100px;
+  text-align: center;
+  font-size: 2rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.counter.animate {
+  transform: scale(1.2);
+}
+.btn-i{
+  padding: 8px 12px;
+  font-weight: 700;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-d,.btn-r,.tog{
+  padding: 8px 12px;
+  font-weight: 700;
+  background-color: brown;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+.box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+.btns{
+  display: flex;
+  gap:10px;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+.btns button:hover{
+  opacity: 0.8;
+}
